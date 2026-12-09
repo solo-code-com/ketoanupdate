@@ -1,17 +1,17 @@
 {
   "latest_version": "0.0.39",
   "release_date": "09/12/2026",
-  "release_notes": "Ban 0.0.39: tinh gon giao dien 6 tab; sao luu nguyen tu, DPAPI fail-closed, doi soat kho tep DB-dia; xuat hoa don mau MISA SME/AMIS; OCR captcha ddddocr; lap/sua/in PDF GNT C1-02/NS, lap GNT tu to khai va fallback tai ho so DVC; cap nhat huong dan su dung.",
+  "release_notes": "Ban 0.0.39: tinh gon giao dien 6 tab; sao luu nguyen tu, DPAPI fail-closed, doi soat kho tep DB-dia; xuat hoa don mau MISA SME/AMIS; OCR captcha ddddocr; lap/sua/in PDF GNT C1-02/NS, lap GNT tu to khai va fallback tai ho so DVC; bo sung trang chu https://solo-code.com; cap nhat huong dan su dung.",
   "download_urls": [
     "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.39/DichVuCongThue.exe"
   ],
-  "sha256": "66078f3270f40e43eb8c550a5cdf753b42a991e443105129c7e73c34bfb89c6c",
+  "sha256": "991c889ab41922abd63c55ee7d6ec4ac0ad3053670fa08b12c46018adac72a22",
   "packages": [
     {
       "type": "zip",
       "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.39/DichVuCongThue-0.0.39.zip",
-      "sha256": "a8270ad26a85984ce79d76dfb2b0c3fc089ecdb0e241352b7c40adf599f52b16",
-      "size": 270350361
+      "sha256": "29294d8c2c9d185a0357ffcacd38a65c0749ab35487a8091a56c555c624c1c7a",
+      "size": 270350149
     }
   ],
   "is_critical": false,
