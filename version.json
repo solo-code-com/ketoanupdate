@@ -1,17 +1,17 @@
 {
-  "latest_version": "0.0.39",
+  "latest_version": "0.0.40",
   "release_date": "09/12/2026",
-  "release_notes": "Ban 0.0.39: tinh gon giao dien 6 tab; sao luu nguyen tu, DPAPI fail-closed, doi soat kho tep DB-dia; xuat hoa don mau MISA SME/AMIS; OCR captcha ddddocr; lap/sua/in PDF GNT C1-02/NS, lap GNT tu to khai va fallback tai ho so DVC; bo sung trang chu https://solo-code.com; cap nhat huong dan su dung.",
+  "release_notes": "Ban 0.0.40: ghep cap hoa don goc <-> dieu chinh/thay the/huy; doi soat cheo hoa don <-> to khai 01/GTGT; kiem tra XMLDSig, nguong 5 trieu, chiet khau & nhieu thue suat; nho dinh khoan theo NCC/mat hang + xuat Bravo, Fast; master password DPAPI khi backup/restore & cot trang thai nhanh nhieu MST.",
   "download_urls": [
-    "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.39/DichVuCongThue.exe"
+    "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.40/DichVuCongThue.exe"
   ],
-  "sha256": "991c889ab41922abd63c55ee7d6ec4ac0ad3053670fa08b12c46018adac72a22",
+  "sha256": "804e6fb3e08f6e5c216b40d4b5b64dd5ec7cff4b110e2225ed95f9047023ac70",
   "packages": [
     {
       "type": "zip",
-      "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.39/DichVuCongThue-0.0.39.zip",
-      "sha256": "29294d8c2c9d185a0357ffcacd38a65c0749ab35487a8091a56c555c624c1c7a",
-      "size": 270350149
+      "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.40/DichVuCongThue-0.0.40.zip",
+      "sha256": "460992679e467341381666ba636b3a2024b545a98dde37bcb6b484b5d8e300ec",
+      "size": 270389141
     }
   ],
   "is_critical": false,

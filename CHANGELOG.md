@@ -6,6 +6,7 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 
 | Bản | Ngày (UTC) | File cài đặt | Ghi chú |
 |---|---|---|---|
+| 0.0.40 | 2026-12-09 | còn | Ghép cặp HĐ gốc/thay thế/điều chỉnh, đối soát 01/GTGT, XMLDSig/5tr, định khoản & Bravo/Fast, master password backup |
 | 0.0.39 | 2026-12-09 | còn | Giao diện 6 tab, đối soát kho tệp, xuất MISA, OCR captcha, GNT C1-02/NS, đồng bộ hướng dẫn |
 | 0.0.38 | 2026-11-20 | còn | Quy hoạch module vào core/ auth/ gdt/ dvc/ services/ |
 | 0.0.37 | 2026-11-20 | còn | Quy hoạch mã nguồn (tests/ scripts/ docs/), dọn 528 MB bản cũ |
@@ -17,6 +18,13 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 | 0.0.31 | 2026-11-19 | đã xoá (chỉ giữ log) | Schema v2: khoá chống trùng thêm người mua, tự nâng cấp có sao lưu |
 
 ## Chi tiết
+
+### 0.0.40 — 09/12/2026
+- Ghép cặp hoá đơn gốc ↔ điều chỉnh/thay thế/huỷ (`TTHDLQuan`), tự loại hoá đơn huỷ và gốc bị thay thế khi lên báo cáo/xuất Excel/MISA/HTKK.
+- Nút **Đối soát 01/GTGT** so sánh tổng hoá đơn thuần trong kỳ với XML tờ khai `01/GTGT` và liệt kê hoá đơn gây lệch.
+- Bổ sung 3 bộ lọc rủi ro trong `invoice_check.py`: xác thực chữ ký số XMLDSig, cảnh báo ngưỡng thanh toán `>= 5 triệu` (đơn lẻ & cộng gộp cùng NCC trong ngày), tiền kiểm chiết khấu thương mại & nhiều thuế suất.
+- Lưu quy tắc định khoản theo MST NCC / từ khoá mặt hàng (`accounting_rules`) và hỗ trợ xuất mẫu **Bravo**, **Fast** ngoài MISA SME/AMIS.
+- Tuỳ chọn *master password* khi sao lưu/phục hồi (kèm cảnh báo DPAPI khi chuyển máy) và bổ sung cột **Đồng bộ HĐ gần nhất**, **Tờ khai kỳ gần nhất** ở danh sách công ty.
 
 ### 0.0.39 — 09/12/2026
 - Tinh gọn giao diện còn 6 tab, đồng bộ phiên liên tab và hướng dẫn sử dụng (`HUONG_DAN.html`, `HUONG_DAN-NHANH.txt`).
