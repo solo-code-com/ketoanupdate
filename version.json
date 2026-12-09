@@ -1,17 +1,17 @@
 {
-  "latest_version": "0.0.38",
-  "release_date": "20/11/2026",
-  "release_notes": "Ban 0.0.38: hoan tat quy hoach ma nguon theo huong phat trien lau dai — 36 module duoc chia vao 5 goi: core/ (du lieu, luu tru, bao mat, tien ich), auth/ (phien va dang nhap cong), gdt/ (cong hoa don dien tu), dvc/ (cong dich vu cong, to khai), services/ (sao luu, PDF, nhap tep, bao cao, email). Diem vao app.py, build.py va updater.py giu o goc. Khong thay doi chuc nang; da chay lai toan bo 312 test, kiem ma, quet bao mat nghiem ngat va khoi dong thu ban dong goi 10 giay de xac nhan dong goi dung.",
+  "latest_version": "0.0.39",
+  "release_date": "09/12/2026",
+  "release_notes": "Ban 0.0.39: tinh gon giao dien 6 tab; sao luu nguyen tu, DPAPI fail-closed, doi soat kho tep DB-dia; xuat hoa don mau MISA SME/AMIS; OCR captcha ddddocr; lap/sua/in PDF GNT C1-02/NS, lap GNT tu to khai va fallback tai ho so DVC; cap nhat huong dan su dung.",
   "download_urls": [
-    "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.38/DichVuCongThue.exe"
+    "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.39/DichVuCongThue.exe"
   ],
-  "sha256": "cfe534c79596535a87ddf36c93ea9957c0bcdd976968525c636efc9b057870f1",
+  "sha256": "66078f3270f40e43eb8c550a5cdf753b42a991e443105129c7e73c34bfb89c6c",
   "packages": [
     {
       "type": "zip",
-      "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.38/DichVuCongThue-0.0.38.zip",
-      "sha256": "8ec35f39ec93413016f11aec8a986c045ed4e4a498dc8fe0135f959f53d65279",
-      "size": 269574287
+      "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.39/DichVuCongThue-0.0.39.zip",
+      "sha256": "a8270ad26a85984ce79d76dfb2b0c3fc089ecdb0e241352b7c40adf599f52b16",
+      "size": 270350361
     }
   ],
   "is_critical": false,

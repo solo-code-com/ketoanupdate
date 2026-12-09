@@ -6,6 +6,7 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 
 | Bản | Ngày (UTC) | File cài đặt | Ghi chú |
 |---|---|---|---|
+| 0.0.39 | 2026-12-09 | còn | Giao diện 6 tab, đối soát kho tệp, xuất MISA, OCR captcha, GNT C1-02/NS, đồng bộ hướng dẫn |
 | 0.0.38 | 2026-11-20 | còn | Quy hoạch module vào core/ auth/ gdt/ dvc/ services/ |
 | 0.0.37 | 2026-11-20 | còn | Quy hoạch mã nguồn (tests/ scripts/ docs/), dọn 528 MB bản cũ |
 | 0.0.36 | 2026-11-20 | còn | Chống zip-slip (backup + PDF từ ZIP), validate MST, ngày sai báo lỗi, chỉ tin khoá Ed25519 nhúng trong code |
@@ -16,6 +17,13 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 | 0.0.31 | 2026-11-19 | đã xoá (chỉ giữ log) | Schema v2: khoá chống trùng thêm người mua, tự nâng cấp có sao lưu |
 
 ## Chi tiết
+
+### 0.0.39 — 09/12/2026
+- Tinh gọn giao diện còn 6 tab, đồng bộ phiên liên tab và hướng dẫn sử dụng (`HUONG_DAN.html`, `HUONG_DAN-NHANH.txt`).
+- Độ tin cậy & lưu trữ: sao lưu nguyên tử (`backup_journal.py`), DPAPI fail-closed, đối soát kho tệp DB ↔ ổ đĩa và xác thực artifact hóa đơn.
+- Xuất dữ liệu hóa đơn sang mẫu nhập khẩu MISA SME/AMIS (`.xlsx`).
+- Tích hợp OCR `ddddocr` cho hộp thoại captcha và đo độ chuẩn xác.
+- Lập/sửa/in PDF Giấy nộp tiền `C1-02/NS`, lập GNT từ tờ khai và bổ sung fallback tải hồ sơ DVC.
 
 ### 0.0.38 — 20/11/2026
 - Quy hoạch mã nguồn theo miền: 36 module vào `core/`, `auth/`, `gdt/`, `dvc/`,
