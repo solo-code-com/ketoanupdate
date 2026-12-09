@@ -6,6 +6,7 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 
 | Bản | Ngày (UTC) | File cài đặt | Ghi chú |
 |---|---|---|---|
+| 0.0.41 | 2026-12-09 | còn | Chuẩn hoá bộ xuất Bravo 8 theo cấu trúc bravo.db (01_BKCT_HoaDon_MuaBan, 02_DM_DoiTuong_KH_NCC, 03_DM_VatTu_HangHoa) |
 | 0.0.40 | 2026-12-09 | còn | Ghép cặp HĐ gốc/thay thế/điều chỉnh, đối soát 01/GTGT, XMLDSig/5tr, định khoản & Bravo/Fast, master password backup |
 | 0.0.39 | 2026-12-09 | còn | Giao diện 6 tab, đối soát kho tệp, xuất MISA, OCR captcha, GNT C1-02/NS, đồng bộ hướng dẫn |
 | 0.0.38 | 2026-11-20 | còn | Quy hoạch module vào core/ auth/ gdt/ dvc/ services/ |
@@ -18,6 +19,9 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 | 0.0.31 | 2026-11-19 | đã xoá (chỉ giữ log) | Schema v2: khoá chống trùng thêm người mua, tự nâng cấp có sao lưu |
 
 ## Chi tiết
+
+### 0.0.41 — 09/12/2026
+- Chuẩn hoá bộ xuất **Bravo 8** theo đúng cấu trúc `bravo.db`: sheet `01_BKCT_HoaDon_MuaBan` (30 cột, dòng 1 tên trường DB, dòng 2 tiêu đề tiếng Việt, `DocCode` = `PN`/`HD`, `TaxRate` dạng số), cùng `02_DM_DoiTuong_KH_NCC` và `03_DM_VatTu_HangHoa`.
 
 ### 0.0.40 — 09/12/2026
 - Ghép cặp hoá đơn gốc ↔ điều chỉnh/thay thế/huỷ (`TTHDLQuan`), tự loại hoá đơn huỷ và gốc bị thay thế khi lên báo cáo/xuất Excel/MISA/HTKK.

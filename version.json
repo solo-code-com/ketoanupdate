@@ -1,17 +1,17 @@
 {
-  "latest_version": "0.0.40",
+  "latest_version": "0.0.41",
   "release_date": "09/12/2026",
-  "release_notes": "Ban 0.0.40: ghep cap hoa don goc <-> dieu chinh/thay the/huy; doi soat cheo hoa don <-> to khai 01/GTGT; kiem tra XMLDSig, nguong 5 trieu, chiet khau & nhieu thue suat; nho dinh khoan theo NCC/mat hang + xuat Bravo, Fast; master password DPAPI khi backup/restore & cot trang thai nhanh nhieu MST.",
+  "release_notes": "Ban 0.0.41: chuan hoa bo xuat Bravo 8 theo cau truc bravo.db (01_BKCT_HoaDon_MuaBan 30 cot, 02_DM_DoiTuong_KH_NCC, 03_DM_VatTu_HangHoa) va giu day du cac tinh nang ban 0.0.40.",
   "download_urls": [
-    "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.40/DichVuCongThue.exe"
+    "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.41/DichVuCongThue.exe"
   ],
-  "sha256": "804e6fb3e08f6e5c216b40d4b5b64dd5ec7cff4b110e2225ed95f9047023ac70",
+  "sha256": "fb4f1118f6e54cb6114c8b39334b1030f5950d3817e50d4f05a2ef72f2fa2453",
   "packages": [
     {
       "type": "zip",
-      "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.40/DichVuCongThue-0.0.40.zip",
-      "sha256": "460992679e467341381666ba636b3a2024b545a98dde37bcb6b484b5d8e300ec",
-      "size": 270389141
+      "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.41/DichVuCongThue-0.0.41.zip",
+      "sha256": "d114de6a2e1e3d0ac8b496b4899bd4722ceec24250df1bbbf7c0b9d56da94ddd",
+      "size": 270390733
     }
   ],
   "is_critical": false,
