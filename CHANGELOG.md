@@ -6,6 +6,7 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 
 | Bản | Ngày (UTC) | File cài đặt | Ghi chú |
 |---|---|---|---|
+| 0.0.42 | 2026-12-10 | còn |
 | 0.0.41 | 2026-12-09 | còn | Chuẩn hoá bộ xuất Bravo 8 theo cấu trúc bravo.db (01_BKCT_HoaDon_MuaBan, 02_DM_DoiTuong_KH_NCC, 03_DM_VatTu_HangHoa) |
 | 0.0.40 | 2026-12-09 | còn | Ghép cặp HĐ gốc/thay thế/điều chỉnh, đối soát 01/GTGT, XMLDSig/5tr, định khoản & Bravo/Fast, master password backup |
 | 0.0.39 | 2026-12-09 | còn | Giao diện 6 tab, đối soát kho tệp, xuất MISA, OCR captcha, GNT C1-02/NS, đồng bộ hướng dẫn |
@@ -19,6 +20,12 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 | 0.0.31 | 2026-11-19 | đã xoá (chỉ giữ log) | Schema v2: khoá chống trùng thêm người mua, tự nâng cấp có sao lưu |
 
 ## Chi tiết
+
+### 0.0.42 (2026-12-10)
+- **Tải PDF VNPT nền**: bổ sung worker nền và hộp thoại tải PDF hóa đơn từ portal VNPT.
+- **Nhãn hóa đơn theo kỳ (>2.000 HĐ)** & **thao tác nhanh**: hiển thị rõ số hóa đơn trong kỳ/tổng, phím tắt `Ctrl+D`/ghi chú hàng loạt có kiểm tra khóa sổ, `F5` làm mới và nút hiện mật khẩu.
+- **Quét email hóa đơn IMAP**: đọc hộp thư hóa đơn với mật khẩu bảo vệ DPAPI và chống Zip-Slip.
+- **Ổn định đăng nhập HDDT & UI**: lazy-load OCR/session khỏi luồng UI, fail-fast khi cổng timeout hoặc trả HTTP 200 rỗng ở `/api/captcha`, mở rộng lấy JWT từ cookie/`localStorage`/`sessionStorage` khi đăng nhập qua trình duyệt, và tách dòng nút `Đăng nhập (nhập captcha)` để không bị mất chữ ở cửa sổ thu nhỏ.
 
 ### 0.0.41 — 09/12/2026
 - Chuẩn hoá bộ xuất **Bravo 8** theo đúng cấu trúc `bravo.db`: sheet `01_BKCT_HoaDon_MuaBan` (30 cột, dòng 1 tên trường DB, dòng 2 tiêu đề tiếng Việt, `DocCode` = `PN`/`HD`, `TaxRate` dạng số), cùng `02_DM_DoiTuong_KH_NCC` và `03_DM_VatTu_HangHoa`.
