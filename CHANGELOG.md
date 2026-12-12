@@ -6,6 +6,7 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 
 | Bản | Ngày (UTC) | File cài đặt | Ghi chú |
 |---|---|---|---|
+| 0.0.43 | 2026-12-12 | còn | Sửa báo nhầm khoá tài khoản; ổn định captcha HĐĐT; nút không mất chữ khi cửa sổ nhỏ |
 | 0.0.42 | 2026-12-10 | còn |
 | 0.0.41 | 2026-12-09 | còn | Chuẩn hoá bộ xuất Bravo 8 theo cấu trúc bravo.db (01_BKCT_HoaDon_MuaBan, 02_DM_DoiTuong_KH_NCC, 03_DM_VatTu_HangHoa) |
 | 0.0.40 | 2026-12-09 | còn | Ghép cặp HĐ gốc/thay thế/điều chỉnh, đối soát 01/GTGT, XMLDSig/5tr, định khoản & Bravo/Fast, master password backup |
@@ -20,6 +21,11 @@ ghi lại ở đây** để còn đối chiếu khi cần.
 | 0.0.31 | 2026-11-19 | đã xoá (chỉ giữ log) | Schema v2: khoá chống trùng thêm người mua, tự nâng cấp có sao lưu |
 
 ## Chi tiết
+
+### 0.0.43 (2026-12-12)
+- **Không báo nhầm khoá tài khoản**: chỉ kết luận khoá khi cổng nói đích danh tài khoản; 429/HTML/5xx là lỗi mạng; trạng thái khoá/sai tài khoản tự hết hạn sau 24 giờ; thêm nút **Xoá bộ đếm đăng nhập** ở tab Cài đặt.
+- **Ổn định captcha HĐĐT**: lấy captcha 3 lần với timeout tăng dần, thêm cache-buster, thử lại khi cổng trả HTML/rỗng, báo rõ khi cổng treo và không gửi thông tin đăng nhập.
+- **Nút không mất chữ khi cửa sổ không full**: lưới 3x2 cho nút đăng nhập ở Hồ sơ Công ty, thanh thao tác Tờ khai tự xuống dòng, nhãn sidebar ngắn lại (tooltip đầy đủ), thanh trạng thái giữ đủ chỗ cho nút Cập nhật/Hướng dẫn.
 
 ### 0.0.42 (2026-12-10)
 - **Tải PDF VNPT nền**: bổ sung worker nền và hộp thoại tải PDF hóa đơn từ portal VNPT.

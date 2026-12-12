@@ -1,17 +1,17 @@
 {
-  "latest_version": "0.0.42",
-  "release_date": "10/12/2026",
-  "release_notes": "Ban 0.0.42: bo sung tai PDF VNPT nen, nhan tai hoa don theo ky (>2.000 HD), thao tac nhanh ghi chu co kiem tra khoa so, quet email hoa don IMAP (DPAPI), sua do/timeout khi dang nhap captcha va lay phien qua trinh duyet, va tach dong nut Dang nhap (nhap captcha) de khong bi mat chu o cua so thu nho.",
+  "latest_version": "0.0.43",
+  "release_date": "12/12/2026",
+  "release_notes": "Ban 0.0.43: sua phan loai loi dang nhap (khong con bao nham tai khoan bi khoa khi cong tra 429/HTML loi; trang thai khoa/sai tai khoan tu het han sau 24 gio, them nut xoa bo dem dang nhap); on dinh lay captcha HDDT (thu 3 lan, timeout tang dan, cache-buster, bao ro khi cong treo); sua nut bi mat chu khi cua so khong full (luoi nut dang nhap, thanh thao tac tu xuong dong, sidebar, thanh trang thai).",
   "download_urls": [
-    "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.42/DichVuCongThue.exe"
+    "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.43/DichVuCongThue.exe"
   ],
-  "sha256": "a82ba4cca18e04dd46e3b3c0da85e32b8a660f0d95f9876f59d420731faf4056",
+  "sha256": "2fa4af76e6d31a7dd265150e265f885da7035ce3fdd00b30f937aa392c903527",
   "packages": [
     {
       "type": "zip",
-      "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.42/DichVuCongThue-0.0.42.zip",
-      "sha256": "15998b5482965429fab2daaa3fc5b38cc99b34c0589c494572ec243a7b6999cb",
-      "size": 270455320
+      "url": "https://github.com/solo-code-com/ketoanupdate/releases/download/v0.0.43/DichVuCongThue-0.0.43.zip",
+      "sha256": "4e6328580faf6ee0ab4538a7ff5ca5984b50781232ceedc11b23debac1f68240",
+      "size": 270459536
     }
   ],
   "is_critical": false,
